@@ -44,7 +44,7 @@ In teams of 3, you will create a 10 – 15 minute slideshow presentation on an a
 |-------------------------------------------------|------------------|
 | Quizzes (4 @ 15 pts each)                       | 60               |
 | Worksheets & Homework (10 @ 10 pts each - AVG)                  | 90              |
-| Biodiversity Presentation(Includes 10-pt peer review)          | 40               |
+| Biodiversity Presentation(Includes 10-pt peer review)          | 50               |
 | **Total Pts:**                                  | 200              |
 
 
