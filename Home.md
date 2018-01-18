@@ -1,1 +1,5 @@
-Welcome to the courses_visger wiki!
+Welcome to the Visger course wiki!
+
+Use the side bar to view syllabi for my current courses, or click the links below:
+
+Bio 1 [Lecture](https://github.com/cvisger/courses_visger/wiki/Bio1-spring18-Lecture-Syl) [Lab](https://github.com/cvisger/courses_visger/wiki/Bio1-spring-18-Lab-Syl) [Activity](https://github.com/cvisger/courses_visger/wiki/Bio1-spring-18-Activity-Syl)
