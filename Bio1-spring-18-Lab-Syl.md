@@ -1,4 +1,4 @@
-BIO 1: Biodiversity, Evolution and Ecology: Laboratory Fall 2017
+BIO 1: Biodiversity, Evolution and Ecology: Laboratory Spring 2018
 ===
 
 
