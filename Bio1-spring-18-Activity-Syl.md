@@ -31,9 +31,6 @@ The point breakdown for BIO 1 activity is as follows.  More information about du
 ### Quizzes:
  There will be four 10-15 min quizzes given at the discretion of the instructor, but students should expect an assessment every two weeks.  Quizzes will include general questions from the prior week or two regarding overarching concepts.  Quizzes may also assess your familiarity with the present Activity exercise as well. Therefore, it is highly recommended that you familiarize yourself with Activity exercises before you arrive for class.  **Quizzes cannot be made up.**
 
-### Lab Reports:  
-The art of scientific writing is one of the most important elements of this course.  You will be expected to develop three lab reports concerning selected exercises conducted during the lab sequence.  These assignments and due dates will be provided to you by your lab instructor and they are expected to be written in the format specified in Lab Exercise 1.  The details for these reports will be further discussed as the semester progresses.
-
 ### Worksheets & Pre-assignments:
 Most activities have worksheets that must be turned in by the end of the session.  In addition, some activities will have short pre-assignments or homework that must be completed and turned in at the start of the appropriate session.  These assignments will be worth 10 points each, and your earned average for these assignments will be adjusted to a total of 90 possible points (See point totals below).
 
