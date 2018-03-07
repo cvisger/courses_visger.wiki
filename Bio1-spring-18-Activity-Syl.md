@@ -81,7 +81,7 @@ I have a zero-tolerance policy for cheating, and I expect you to know what cheat
 | 9             | 3/19          | **No Activity - Spring Break**                                                                                |
 | 10            | 3/26          | **No Activity - Cesar Chavez**                                                                                |
 | 11            | 4/2           | Sexual Encounters of the Floral Kind video                                                                    |
-| 12            | 4/9           | Free Session to Work on Biodiversity Presentations                                                            |
+| 12            | 4/9           | 2nd Paper Discussion; Relevance to River Project                                                            |
 | 13            | 4/16          | Free Session to Work on Biodiversity Presentations                                                            |
 | 14            | 4/23          | Discussion session: Relating the Literature to the River Project Reports - Presentation Discussion/Free-time  |
 | 15            | 4/30          | Biodiversity presentations                                                                                    |
