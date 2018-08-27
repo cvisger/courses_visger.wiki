@@ -1,1 +1,0 @@
-![](/bio224_Fall18.syl.pdf)
